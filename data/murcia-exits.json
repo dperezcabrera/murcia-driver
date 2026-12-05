@@ -1,0 +1,95 @@
+{
+ "source": "© OpenStreetMap contributors",
+ "license": "ODbL-1.0",
+ "fetchedAt": "2026-12-03T19:05:31.514Z",
+ "osmTimestamp": "2026-12-03T19:05:31.510Z",
+ "exits": [
+  {
+   "id": 248924915,
+   "ref": "4",
+   "point": [
+    -995.2,
+    -574.1
+   ],
+   "link": 23939408,
+   "destinations": [
+    "Murcia Centro",
+    "Ronda Norte"
+   ],
+   "refs": []
+  },
+  {
+   "id": 249485063,
+   "ref": "3",
+   "point": [
+    -1301.3,
+    -1081.8
+   ],
+   "link": 41473815,
+   "destinations": [
+    "Murcia Centro",
+    "Ronda Norte"
+   ],
+   "refs": []
+  },
+  {
+   "id": 250830324,
+   "ref": "7B",
+   "point": [
+    -269.2,
+    2132.7
+   ],
+   "link": 23194080,
+   "destinations": [
+    "Ronda Sur",
+    "Patiño"
+   ],
+   "refs": []
+  },
+  {
+   "id": 313483701,
+   "ref": "3B",
+   "point": [
+    -1504.5,
+    -1413.4
+   ],
+   "link": 28537938,
+   "destinations": [
+    "Murcia Norte",
+    "Espinardo"
+   ],
+   "refs": []
+  },
+  {
+   "id": 715785242,
+   "ref": "6B",
+   "point": [
+    -423.6,
+    1772.2
+   ],
+   "link": 57731074,
+   "destinations": [
+    "Santo Ángel",
+    "Ronda Sur",
+    "Patiño"
+   ],
+   "refs": []
+  },
+  {
+   "id": 12617085646,
+   "ref": "2",
+   "point": [
+    -1820.2,
+    -1717.7
+   ],
+   "link": 28531736,
+   "destinations": [
+    "Murcia Norte",
+    "Av. Juan Carlos I",
+    "La Albatalía",
+    "Espinardo"
+   ],
+   "refs": []
+  }
+ ]
+}
