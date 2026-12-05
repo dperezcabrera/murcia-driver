@@ -1,0 +1,11 @@
+{
+  "title": "Murcia Driver",
+  "category": "Conducción",
+  "description": "Conduce por las calles de Murcia en un mapa basado en la ciudad real.",
+  "cover": "./assets/cover-granvia.webp",
+  "tags": [
+    "Exploración",
+    "Mapa real"
+  ],
+  "author": "dperezcabrera"
+}
