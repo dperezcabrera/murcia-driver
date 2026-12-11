@@ -1,0 +1,1 @@
+import{T as i,c as l,b as d}from"./index-CYsUY6Ek.js";function k(r,t,c){const a=new i,e=l(r,{asphalt:a,paving:a,facades:a,grass:a,facadeRelief:a},void 0,t,c);return{builder:e,bake(s,n){e.roughly(n);const o=e.build(s);for(;!o.next().done;);const u=d(e.chunksOf(s),e.materials,{exact:!0});return e.dispose(s),u}}}export{k as createZoneBaker};
