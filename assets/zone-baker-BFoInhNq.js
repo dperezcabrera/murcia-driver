@@ -1,0 +1,1 @@
+import{T as l,c as d,b as f}from"./game-boot-CmRScx19.js";import"./index-Dk239HgM.js";function h(r,t,c,n=[]){const a=new l,e=d(r,{asphalt:a,paving:a,facades:a,grass:a,facadeRelief:a},void 0,t,c,n);return{builder:e,bake(s,o){e.roughly(o);const i=e.build(s);for(;!i.next().done;);const u=f(e.chunksOf(s),e.materials,{exact:!0});return e.dispose(s),u}}}export{h as createZoneBaker};
