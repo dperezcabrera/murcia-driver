@@ -1,0 +1,1 @@
+const a=[{tipo:"centro",entra:1,sale:6,x:.035,y:.065,talla:.3,funde:.6,grande:"Recreación"},{tipo:"centro",entra:18.15,sale:21.5,y:.76,talla:1.15,funde:.35,grande:"La toma de Qart Hadasht"}],t={textos:a};export{t as default,a as textos};
